@@ -1,0 +1,33 @@
+@startuml
+left to right direction
+
+package "Harware specific drivers" {
+    [Internal ADC] as adc
+    [Encoder SPI] as enc
+    [Internal PWM] as pwm
+    [Internal FDCAN] as fdcan
+  }
+
+package "Drivers" {
+    [ADC] as adc_d
+    [ENCODER] as enc_d
+    [PWM] as pwm_d
+    [MSG] as msg
+    }
+
+package "FOC" {
+    [ANGLE] as angl
+    [CURRENT] as cur
+    [LOG] as log
+  }
+
+adc --> adc_d : adc_raw_get_data || adc_raw_get_data_raw
+spi <--> enc_d : raw data
+fdcan <--> msg : ring_pop
+
+adc_d --> cur : get_current
+enc_d --> angl : get_angl
+msg --> log : read
+log --> msg : printf
+
+@enduml

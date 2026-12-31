@@ -1,0 +1,84 @@
+/fw/STM32CubeG4/
+/.venv/
+__pycache__/
+*.pyc
+
+# For PCBs designed using KiCad: http://www.kicad-pcb.org/
+# Format documentation: http://kicad-pcb.org/help/file-formats/
+
+# Temporary files
+*-backups/
+*.000
+*.bak
+*.bck
+*.kicad_sch.lck
+*.kicad_pcb-bak
+*.kicad_pcb.lck
+*#auto_saved_files#
+
+*~
+_autosave-*
+*.tmp
+*-cache.lib
+*-rescue.lib
+*-save.pro
+*-save.kicad_pcb
+*.sch-bak
+fp-info-cache
+
+# Netlist files (exported from Eeschema)
+*.net
+
+# Autorouter files (exported from Pcbnew)
+*.dsn
+*.ses
+
+# Visual Studio Code
+*.vscode/
+
+# Prerequisites
+*.d
+
+build/
+# Build artifacts
+**/Debug/
+**/Release/
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.o
+*.su
+*.d
+*.lst
+*.cyclo
+
+# Файлы IDE
+.settings/
+.metadata/
+*.launch
+*.project.lock
+# CubeMX files
+# *.ioc
+# .mxproject
+
+# IDE files
+.project
+.cproject
+.settings/
+
+# User-specific files
+.idea/
+.vscode/
+.clangd
+.cache/
+
+# Compiled Object files
+*.o
+*.su
+*.lst
+
+# Precompiled Headers
+*.gch
+*.pch

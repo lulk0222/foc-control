@@ -1,0 +1,33 @@
+### Footprint positions - created on 2026-01-28T23:38:29+0300 ###
+### Printed by KiCad version 9.0.2+dfsg-1
+## Unit = mm, Angle = deg.
+## Side : bottom
+# Ref     Val        Package                                              PosX       PosY       Rot  Side
+C1        4.7uF      C_1210_3225Metric                                158.5000  -126.0000   90.0000  bottom
+C9        4.7uF      C_1210_3225Metric                                154.5000  -126.0000  -90.0000  bottom
+C17       10nF       C_0805_2012Metric                                149.5000  -122.5000    0.0000  bottom
+C20       100nF      C_0603_1608Metric                                146.0000  -122.5000    0.0000  bottom
+C22       1uF        C_0603_1608Metric                                141.3700  -109.6200   45.0000  bottom
+C25       1uF        C_0603_1608Metric                                162.0000  -108.7250   90.0000  bottom
+C26       1uF        C_0603_1608Metric                                126.5000  -113.5000  180.0000  bottom
+C27       22pF       C_0603_1608Metric                                149.5000  -108.5000   90.0000  bottom
+C28       4.7uF      C_1210_3225Metric                                126.5000  -127.5000    0.0000  bottom
+C29       1uF        C_0603_1608Metric                                162.5000  -119.0000  -90.0000  bottom
+C30       22pF       C_0603_1608Metric                                149.5000  -111.5000   90.0000  bottom
+C31       100uF      C_0603_1608Metric                                150.0000  -118.0000   90.0000  bottom
+C32       10uF       C_0603_1608Metric                                151.5000  -118.0000   90.0000  bottom
+C33       1uF        C_0603_1608Metric                                162.5000  -125.2250  -90.0000  bottom
+C34       22pF       C_0603_1608Metric                                149.5500  -114.5100  -90.0000  bottom
+DA3       INA240A2D  SOIC-8_3.9x4.9mm_P1.27mm                         167.0000  -112.0000    0.0000  bottom
+DA4       INA240A2D  SOIC-8_3.9x4.9mm_P1.27mm                         167.0000  -119.0000    0.0000  bottom
+DA5       INA240A2D  SOIC-8_3.9x4.9mm_P1.27mm                         167.0000  -126.0000    0.0000  bottom
+DD2       TCAN330G   SOIC-8_3.9x4.9mm_P1.27mm                         126.5000  -118.5000  -90.0000  bottom
+DD3       AS5048A    TSSOP-14_4.4x5mm_P0.65mm                         156.5000  -119.0000  180.0000  bottom
+R6        60         R_0603_1608Metric                                125.0000  -124.0000   90.0000  bottom
+R7        60         R_0603_1608Metric                                128.0000  -123.8250  -90.0000  bottom
+R8        100        R_0603_1608Metric                                152.6750  -109.5000  180.0000  bottom
+R13       100        R_0603_1608Metric                                152.6750  -111.5000    0.0000  bottom
+R16       1k         R_0603_1608Metric                                161.5900  -115.8500    0.0000  bottom
+R17       100        R_0603_1608Metric                                152.6750  -113.5000  180.0000  bottom
+TH1       10k        R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical   132.9000  -117.5000   90.0000  bottom
+## End

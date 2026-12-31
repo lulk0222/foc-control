@@ -1,0 +1,91 @@
+# Board wiring; generated values must be connected to the firmware separately.
+[target]
+backend = "stm32g4"
+mcu = "STM32G431CB"
+package = "LQFP48"
+
+[can]
+instance = "FDCAN1"
+rx = "PA11"
+tx = "PA12"
+mode = "classic"
+nominal_bitrate = 500000
+
+[adc]
+instance = "ADC1"
+resolution_bits = 12
+
+# Array order defines conversion rank; names identify the measured phases.
+[[adc.channels]]
+name = "current_a"
+pin = "PA2"
+
+[[adc.channels]]
+name = "current_b"
+pin = "PA3"
+
+[[adc.channels]]
+name = "current_c"
+pin = "PB1"
+
+[current_sense]
+reference_v = 2.9
+gain = 50.0
+shunt_ohm = 0.01
+# Phase U (PB1): estimated R13 + PCB path, pending reference measurement.
+sense3_effective_shunt_ohm = 0.020
+zero_raw = 2048.0
+
+[spi]
+instance = "SPI1"
+sck = "PB3"
+miso = "PB4"
+mosi = "PB5"
+spi_prescaler = 32 # Current APB2 clock: 170 MHz / 32.
+mode = 1
+word_bits = 16
+bit_order = "msb"
+
+[encoder]
+cs = "PA15"
+cs_active_level = "low"
+startup_delay_ms = 10
+cs_delay_us = 1
+
+[pwm]
+instance = "TIM1"
+deadtime = 1000
+frequency_hz = 20000
+alignment = "center"
+phase_u = { pin = "PA8", channel = 1, enable = "PB6" }
+phase_v = { pin = "PA9", channel = 2, enable = "PB7" }
+phase_w = { pin = "PA10", channel = 3, enable = "PB9" }
+
+[driver]
+enable_active_level = "high"
+enable_initial_level = "low"
+# DRV8313: PC13 = nRESET, PC15 = nSLEEP.
+control_1 = { pin = "PC13", initial_level = "high" }
+control_2 = { pin = "PC15", initial_level = "low" }
+startup_delay_ms = 1
+
+[led]
+pin = "PA7"
+active_level = "high"
+toggle_interval_ms = 300
+
+[motor]
+bus_voltage_v = 24.0
+
+# Default gains used when FlashDB has no valid entry for a controller.
+[pid]
+current = { kp = 0.8, ki = 1700.0, kd = 0.0 } # Id and Iq
+velocity = { kp = 0.02, ki = 0.01 }
+position = { kp = 20.0, ki = 0.1 }
+
+# Matches embed/platform/stm32g4/src/rcc.c; this profile does not generate the clock tree.
+[stm32g4]
+clock_profile = "hsi_170mhz"
+
+[stm32g4.adc]
+sampling_cycles = 24.5
